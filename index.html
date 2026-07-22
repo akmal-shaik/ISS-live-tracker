@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>ISS Live Tracker</title>
+</head>
+
+<body>
+
+    <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+        <span id="theme-icon">☀️</span>
+        <span id="theme-label">LIGHT</span>
+    </button>
+
+    <main class="app">
+
+        <header class="hero">
+            <p class="eyebrow">ORBITAL TELEMETRY SYSTEM</p>
+            <h1>ISS Live Tracker</h1>
+            <p class="subtitle">Real time position of the International Space Station (ISS)
+            </p>
+        </header>
+
+        <section class="coordinate-panel">
+
+            <div class="coordinate">
+                <span class="label">LATITUDE</span>
+                <span class="value">
+                    <span id="latitude">Loading...</span>°
+                </span>
+            </div>
+
+            <div class="coordinate">
+                <span class="label">LONGITUDE</span>
+                <span class="value">
+                    <span id="longitude">Loading...</span>°
+                </span>
+            </div>
+
+        </section>
+
+        <div id="status" class="status connecting">
+            <span class="status-dot"></span>
+            <span id="status-text">CONNECTING</span>
+        </div>
+
+        <section id="map">
+
+            <div class="map-header">
+                <span>EARTH // LIVE POSITION</span>
+                <span class="map-coordinates">ISS-25544</span>
+            </div>
+
+            <img
+                id="world-map"
+                src="./assets/world-map.svg"
+                alt="World map"
+            >
+
+            <div id="iss-marker">🛰️</div>
+
+        </section>
+
+        <section id="telemetry">
+
+            <div class="telemetry-card">
+                <span class="label">ALTITUDE</span>
+
+                <span class="telemetry-value">
+                    <span id="altitude">Loading...</span>
+                    <small>km</small>
+                </span>
+            </div>
+
+            <div class="telemetry-card">
+                <span class="label">VELOCITY</span>
+
+                <span class="telemetry-value">
+                    <span id="velocity">Loading...</span>
+                    <small>km/h</small>
+                </span>
+            </div>
+
+            <div class="telemetry-card">
+                <span class="label">LAST UPDATE</span>
+
+                <span class="telemetry-value">
+                    <span id="updated">--</span>
+                </span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
